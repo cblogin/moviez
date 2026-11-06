@@ -1,9 +1,9 @@
 {
   "config": {
-    "min": 500,
+    "min": 100,
     "range": 5
   },
   "smart_links": [
-    "https://www.google.com/"
+    "https://play.google.com/store/apps/details?id=com.apexbrowser.app"
   ]
 }
